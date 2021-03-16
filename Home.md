@@ -1,2 +1,2 @@
-# Project Documentation for the Smapp App
+![](https://github.com/lexylynn21/Smapp/blob/main/Pics/Use-Case-%201.png)# Project Documentation for the Smapp App
 [Functional Requirements Document] (https://github.com/lexylynn21/Smapp/wiki/Functional-Requirements-Documents)
